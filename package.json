@@ -6,11 +6,11 @@
   "author": "Parshv Limbad",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ParshvLimbad/one-click-listings.git"
+    "url": "git+https://github.com/ParshvLimbad/OneClickList.git"
   },
-  "homepage": "https://github.com/ParshvLimbad/one-click-listings#readme",
+  "homepage": "https://github.com/ParshvLimbad/OneClickList#readme",
   "bugs": {
-    "url": "https://github.com/ParshvLimbad/one-click-listings/issues"
+    "url": "https://github.com/ParshvLimbad/OneClickList/issues"
   },
   "keywords": [
     "directory-submission",

@@ -9,8 +9,8 @@
 ## Install and run
 
 ```bash
-git clone https://github.com/ParshvLimbad/one-click-listings.git
-cd one-click-listings
+git clone https://github.com/ParshvLimbad/OneClickList.git
+cd OneClickList
 npm install
 npm run build   # builds the dashboard into dist/
 npm start       # serves everything on http://localhost:4321

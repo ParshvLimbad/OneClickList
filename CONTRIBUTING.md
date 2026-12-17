@@ -34,8 +34,21 @@ server/
   verify-urls.js     Quick HTTP re-check of directories already in the database
 shared/profile.js    Product profile fields (used by both client and server)
 lists/candidates.tsv Candidate directory URLs
+site/                Landing page (Vite + React + Animate UI), deployed to GitHub Pages
 docs/                User documentation
 ```
+
+## Landing page
+
+The website in `site/` has its own dependencies:
+
+```bash
+cd site
+npm install
+npm run dev
+```
+
+Its stats and directory names are generated from `server/directories.seed.json` on every build. Pushing changes to `main` deploys it through `.github/workflows/pages.yml`.
 
 ## Testing changes safely
 

@@ -2,6 +2,8 @@
 
 **Fill in one form about your product. Submit it to 850+ startup, SaaS and AI directories from a real Chrome window on your own computer.**
 
+**Website:** https://parshvlimbad.github.io/OneClickList/
+
 One Click Listings is a free, open-source, local alternative to paid "submit your startup everywhere" services. It opens each directory's submission page, finds the form, fills it from your product profile, and either submits it or leaves it open for you to check. Logins, CAPTCHAs and email confirmations are handled with you in the loop, not around you.
 
 ![Launch page](docs/screenshots/launch.png)
@@ -25,8 +27,8 @@ One Click Listings is a free, open-source, local alternative to paid "submit you
 You need [Node.js](https://nodejs.org) **22.13 or newer** and [Google Chrome](https://www.google.com/chrome/).
 
 ```bash
-git clone https://github.com/ParshvLimbad/one-click-listings.git
-cd one-click-listings
+git clone https://github.com/ParshvLimbad/OneClickList.git
+cd OneClickList
 npm install
 npm run build
 npm start
