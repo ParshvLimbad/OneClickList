@@ -1,9 +1,0 @@
-// Static assets only: no Worker script runs, so requests don't count against Workers limits.
-{
-  "name": "oneclicklist",
-  "compatibility_date": "2026-12-01",
-  "assets": {
-    "directory": "./dist",
-    "not_found_handling": "404-page"
-  }
-}
