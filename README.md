@@ -2,7 +2,7 @@
 
 **Fill in one form about your product. Submit it to 850+ startup, SaaS and AI directories from a real Chrome window on your own computer.**
 
-**Website:** https://parshvlimbad.github.io/OneClickList/
+**Website:** https://oneclicklisting.pages.dev/
 
 One Click Listings is a free, open-source, local alternative to paid "submit your startup everywhere" services. It opens each directory's submission page, finds the form, fills it from your product profile, and either submits it or leaves it open for you to check. Logins, CAPTCHAs and email confirmations are handled with you in the loop, not around you.
 
