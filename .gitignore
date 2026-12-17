@@ -1,0 +1,15 @@
+node_modules/
+dist/
+# Local database, Chrome profile, uploads and screenshots (holds your settings, logins and app passwords)
+data/
+# Optional local font: license may not allow redistribution
+public/fonts/*.woff2
+public/fonts/*.woff
+public/fonts/*.ttf
+public/fonts/*.otf
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db

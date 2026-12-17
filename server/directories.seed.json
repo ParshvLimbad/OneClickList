@@ -1,0 +1,7670 @@
+[
+ {
+  "name": "SaaSHub",
+  "submit_url": "https://www.saashub.com/services/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 18
+ },
+ {
+  "name": "Uneed",
+  "submit_url": "https://www.uneed.best/submit-a-tool",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 17
+ },
+ {
+  "name": "FutureTools",
+  "submit_url": "https://futuretools.io/submit-a-tool",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 15
+ },
+ {
+  "name": "Startup Stash",
+  "submit_url": "https://startupstash.com/get-listed/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 14
+ },
+ {
+  "name": "There's An AI For That",
+  "submit_url": "https://theresanaiforthat.com/launch/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 12
+ },
+ {
+  "name": "Altern",
+  "submit_url": "https://altern.ai/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 11
+ },
+ {
+  "name": "Softwaresuggest",
+  "submit_url": "https://www.softwaresuggest.com/vendors",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 11
+ },
+ {
+  "name": "Toolify",
+  "submit_url": "https://www.toolify.ai/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 11
+ },
+ {
+  "name": "NickLaunches",
+  "submit_url": "https://nicklaunches.com/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 10
+ },
+ {
+  "name": "Startupbuffer",
+  "submit_url": "https://startupbuffer.com/site/submit",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 9
+ },
+ {
+  "name": "SaaSCity",
+  "submit_url": "https://saascity.io/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 9
+ },
+ {
+  "name": "Insidr.ai",
+  "submit_url": "https://www.insidr.ai/submit-tools/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 8
+ },
+ {
+  "name": "Tally",
+  "submit_url": "https://tally.so/r/wd90Pd",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 8
+ },
+ {
+  "name": "Tiny Startups",
+  "submit_url": "https://www.tinystartups.com/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 7
+ },
+ {
+  "name": "Confettisaas",
+  "submit_url": "https://confettisaas.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 6
+ },
+ {
+  "name": "CodeHype",
+  "submit_url": "https://www.codehype.ai/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 6
+ },
+ {
+  "name": "Easywithai",
+  "submit_url": "https://easywithai.com/submit-tool/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 6
+ },
+ {
+  "name": "Smol Launch",
+  "submit_url": "https://smollaunch.com/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 6
+ },
+ {
+  "name": "Geekwire",
+  "submit_url": "https://www.geekwire.com/submit-startup/",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 6
+ },
+ {
+  "name": "Toolpilot",
+  "submit_url": "https://www.toolpilot.ai/pages/submit-your-ai-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 6
+ },
+ {
+  "name": "Awesomeindie",
+  "submit_url": "https://awesomeindie.com/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 5
+ },
+ {
+  "name": "Betabound",
+  "submit_url": "https://betabound.com/announce/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 5
+ },
+ {
+  "name": "Financesonline",
+  "submit_url": "https://financesonline.com/add-product/",
+  "category": "Reviews",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 5
+ },
+ {
+  "name": "Startup Collections",
+  "submit_url": "https://startupcollections.com/submit-product/",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 5
+ },
+ {
+  "name": "AI Tools Directory",
+  "submit_url": "https://aitoolsdirectory.com/submit-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 5
+ },
+ {
+  "name": "BuiltWith",
+  "submit_url": "https://builtwith.com/",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 4
+ },
+ {
+  "name": "Buildvoyage",
+  "submit_url": "https://buildvoyage.com/submit",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Aiagentsdirectory",
+  "submit_url": "https://aiagentsdirectory.com/submit-agent",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "AppRater",
+  "submit_url": "https://apprater.net/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 4
+ },
+ {
+  "name": "AppsThunder",
+  "submit_url": "https://appsthunder.com/submit-your-app/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Web App Rater",
+  "submit_url": "https://webapprater.com/submit-your-web-application-for-review-html",
+  "category": "Reviews",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "1000",
+  "submit_url": "https://1000.tools/signup",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 4
+ },
+ {
+  "name": "Aicenter",
+  "submit_url": "https://aicenter.ai/submit-tools",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 4
+ },
+ {
+  "name": "Simple.ink",
+  "submit_url": "https://www.simple.ink/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "API List",
+  "submit_url": "https://apilist.fun/",
+  "category": "Developer tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Aitoptools",
+  "submit_url": "https://aitoptools.com/claim-your-tool/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Submissionwebdirectory",
+  "submit_url": "https://www.submissionwebdirectory.com/submit.php",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 4
+ },
+ {
+  "name": "Deeplaunch",
+  "submit_url": "https://deeplaunch.io/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Dofollow",
+  "submit_url": "https://dofollow.tools/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Microsaasexamples",
+  "submit_url": "https://www.microsaasexamples.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 3
+ },
+ {
+  "name": "Thataicollection",
+  "submit_url": "https://thataicollection.com/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Aitoolzdir",
+  "submit_url": "https://www.aitoolzdir.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 3
+ },
+ {
+  "name": "Dynamite-ai",
+  "submit_url": "https://dynamite-ai.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 3
+ },
+ {
+  "name": "Aiagentslist",
+  "submit_url": "https://aiagentslist.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 3
+ },
+ {
+  "name": "Aiagentslive",
+  "submit_url": "https://aiagentslive.com/agents/submit/1",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Apps Listo",
+  "submit_url": "https://appslisto.com/submit-your-app/",
+  "category": "Reviews",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Tracxn",
+  "submit_url": "https://tracxn.com/listyourstartup",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Aitoolsmarketer",
+  "submit_url": "https://aitoolsmarketer.com/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "9sites",
+  "submit_url": "https://www.9sites.net/addurl.php",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 3
+ },
+ {
+  "name": "Ainave",
+  "submit_url": "https://ainave.com/submit/products",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Appiod",
+  "submit_url": "https://appiod.com/submit-app-for-review/",
+  "category": "Reviews",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Cipinet",
+  "submit_url": "https://www.cipinet.com/suggest.php?action=addlink&TID=sf",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "ExactSeek",
+  "submit_url": "https://www.exactseek.com/add.html",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Add or Update a Website",
+  "submit_url": "https://www.sitelike.org/add-site",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Webrazzi",
+  "submit_url": "https://webrazzi.com/en/startup-form",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Aihustle",
+  "submit_url": "https://aihustle.tools/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Aipulse.fyi",
+  "submit_url": "https://www.aipulse.fyi/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "AI Tools Saver",
+  "submit_url": "https://www.aitoolsaver.com/submit-ai-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 3
+ },
+ {
+  "name": "Aidirs.best",
+  "submit_url": "https://aidirs.best/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 3
+ },
+ {
+  "name": "Aisotools",
+  "submit_url": "https://aisotools.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 3
+ },
+ {
+  "name": "Aitools.fyi",
+  "submit_url": "https://tally.so/r/2EkV4g?ref=boostmytool.com",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Aiwget",
+  "submit_url": "https://aiwget.com/submit",
+  "category": "Developer tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 3
+ },
+ {
+  "name": "Beingguru",
+  "submit_url": "https://beingguru.com/submit-startup/",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Feedough",
+  "submit_url": "https://www.feedough.com/submit-your-startup/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Thingtesting",
+  "submit_url": "https://thingtesting.com/submit-brand",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Toolio.ai",
+  "submit_url": "https://toolio.ai/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "ToolsFine",
+  "submit_url": "https://toolsfine.com/submit-ai-tools-or-product",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 3
+ },
+ {
+  "name": "Paggu",
+  "submit_url": "https://www.paggu.com/submit-your-startup/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Crozdesk",
+  "submit_url": "https://vendor.revleads.com/signup",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Poweredbyai",
+  "submit_url": "https://poweredbyai.app/submit-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Activesearchresults",
+  "submit_url": "https://www.activesearchresults.com/addwebsite.php",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Justlaunched.fyi",
+  "submit_url": "https://justlaunched.fyi/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Submission",
+  "submit_url": "https://www.brouseai.com/submission/ai",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 3
+ },
+ {
+  "name": "Justhunt",
+  "submit_url": "https://justhunt.co/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Startups.fm",
+  "submit_url": "https://startups.fm/submit",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Saas.fyi",
+  "submit_url": "https://www.saas.fyi/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Startupalternatives",
+  "submit_url": "https://startupalternatives.com/submit",
+  "category": "Alternatives",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "A1.gallery",
+  "submit_url": "https://www.a1.gallery/submit",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Another.directory",
+  "submit_url": "https://another.directory/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Apps400",
+  "submit_url": "https://apps400.com/submit-your-application-for-review",
+  "category": "Reviews",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Appsmirror",
+  "submit_url": "https://appsmirror.com/submit-your-app-for-review",
+  "category": "Reviews",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Capylaunch",
+  "submit_url": "https://capylaunch.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Buildrship",
+  "submit_url": "https://buildrship.xyz/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "CurlShip",
+  "submit_url": "https://curlship.com/",
+  "category": "Developer tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Dirrove",
+  "submit_url": "https://dirrove.com/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Create Product",
+  "submit_url": "https://forg.to/project/new",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Indielineup",
+  "submit_url": "https://indielineup.com/submit/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Launchon.it",
+  "submit_url": "https://launchon.it/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Launchrove",
+  "submit_url": "https://launchrove.com/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Launchtory",
+  "submit_url": "https://launchtory.com/projects/new",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Marketingdb.live",
+  "submit_url": "https://marketingdb.live/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Mozolist",
+  "submit_url": "https://mozolist.com/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Mydentify",
+  "submit_url": "https://mydentify.com/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Phyco",
+  "submit_url": "https://phyco.org/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Revispy",
+  "submit_url": "https://www.revispy.com/login?redirectUrl=%2Flaunchpad",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Saasrove",
+  "submit_url": "https://saasrove.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Thesaasdir",
+  "submit_url": "https://thesaasdir.com/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Tooldirs",
+  "submit_url": "https://tooldirs.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Verifiedtools.info",
+  "submit_url": "https://www.verifiedtools.info/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Webdesign-inspiration",
+  "submit_url": "https://www.webdesign-inspiration.com/web-design-site/submit",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Aimarketing.directory",
+  "submit_url": "https://www.aimarketing.directory/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Ailib.ru",
+  "submit_url": "https://ailib.ru/en/add-ai/free/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Aitoolboard",
+  "submit_url": "https://aitoolboard.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Aitoolnet",
+  "submit_url": "https://www.aitoolnet.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Aitooltrek",
+  "submit_url": "https://aitooltrek.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Aiwith",
+  "submit_url": "https://aiwith.me/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Aimatch.pro",
+  "submit_url": "https://aimatch.pro/list",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Aitoolscapital",
+  "submit_url": "https://aitoolscapital.com/submit-tool/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Aitoolswiki",
+  "submit_url": "https://aitoolswiki.com/submit-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Aitrustlist",
+  "submit_url": "https://aitrustlist.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Anyfp",
+  "submit_url": "https://tooltrove.net/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Bai",
+  "submit_url": "https://bai.tools/submit-ai-tools",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Appsmamma",
+  "submit_url": "https://appsmamma.com/submit-your-app/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Bestaito",
+  "submit_url": "https://bestaito.com/submit-a-ai-tool/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Brofindai",
+  "submit_url": "https://brofindai.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Dokeyai",
+  "submit_url": "https://dokeyai.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Every-ai",
+  "submit_url": "https://every-ai.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Funneldirectory",
+  "submit_url": "https://funneldirectory.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Free-ai-tools-directory",
+  "submit_url": "https://free-ai-tools-directory.com/submit-request/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Getlatka",
+  "submit_url": "https://getlatka.com/add",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Gptacademy",
+  "submit_url": "https://www.gptacademy.co/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "For AI Vendors",
+  "submit_url": "https://hokai.io/for-vendors#get-listed",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Intelligenttools",
+  "submit_url": "https://intelligenttools.co/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Listyourtool",
+  "submit_url": "https://www.listyourtool.com/submit-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Navtools.ai",
+  "submit_url": "https://navtools.ai/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Nextpedia",
+  "submit_url": "https://nextpedia.io/submit-tool/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "RankmyAI",
+  "submit_url": "https://www.rankmyai.com/tool-addition",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Theaitoolsdir",
+  "submit_url": "https://theaitoolsdir.com/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Thedevtoolsdir",
+  "submit_url": "https://thedevtoolsdir.com/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Tipseason",
+  "submit_url": "https://www.tipseason.com/ai-tools/submit-free",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Toolai",
+  "submit_url": "https://www.toolai.io/submit/tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Tooldirectory.ai",
+  "submit_url": "https://tooldirectory.ai/submit-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Tools-ai.online",
+  "submit_url": "https://www.tools-ai.online/submit-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Top AI Tools 2026",
+  "submit_url": "https://www.topaitools4u.site/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Woy.ai",
+  "submit_url": "https://woy.ai/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Indievoice",
+  "submit_url": "https://indievoice.app/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Yaatd",
+  "submit_url": "https://yaatd.com/submit/form/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "LaunchDB Submit Directory Form",
+  "submit_url": "https://launchdb.vercel.app/?submit=",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Vinggle",
+  "submit_url": "https://vinggle.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Website Hunt",
+  "submit_url": "https://www.websitehunt.co/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Aitoolslist",
+  "submit_url": "https://aitoolslist.io/submit-ai-tool/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "DevElif",
+  "submit_url": "https://develif.com/add",
+  "category": "Developer tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Devrove",
+  "submit_url": "https://devrove.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Findthatsoftware",
+  "submit_url": "https://findthatsoftware.com/vendors",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Joinly",
+  "submit_url": "https://www.joinly.xyz/submit-startup",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Nextbigproduct",
+  "submit_url": "https://nextbigproduct.com/list-fast",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "OGFolio",
+  "submit_url": "https://www.ogfolio.com/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "ProductsFarm",
+  "submit_url": "https://productsfarm.com/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Startfa.st",
+  "submit_url": "https://startfa.st/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Create your AgentMRR account",
+  "submit_url": "https://agentmrr.com/signup?redirect=%2Fdashboard",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Aitrendz",
+  "submit_url": "https://aitrendz.xyz/submit-ai-link/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Aibase",
+  "submit_url": "https://app.aibase.com/submission",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Meetnewai",
+  "submit_url": "https://meetnewai.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Suggest a Photo Editing Tool",
+  "submit_url": "https://phototoolfinder.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Giscus",
+  "submit_url": "https://giscus.app/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "247webdirectory",
+  "submit_url": "https://www.247webdirectory.com/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "A2zdir",
+  "submit_url": "https://www.a2zdir.com/submit-a-listing/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Abacklaunch",
+  "submit_url": "https://abacklaunch.com/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Alivedirectory",
+  "submit_url": "https://www.alivedirectory.com/submit.php",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Appdirectory",
+  "submit_url": "https://appdirectory.org/get-listed",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Appscout",
+  "submit_url": "https://www.appscout.co/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Appydev",
+  "submit_url": "https://appydev.co/submit/tool/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Bestwebsites.info",
+  "submit_url": "https://bestwebsites.info/en/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Brightlinksdirectory",
+  "submit_url": "https://www.brightlinksdirectory.com/submit-a-listing/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Browse.fyi",
+  "submit_url": "https://browse.fyi/submit/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Directory.project-bs",
+  "submit_url": "https://directory.project-bs.com/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Buildyourlaunch",
+  "submit_url": "https://buildyourlaunch.com/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Businesstoolvault",
+  "submit_url": "https://www.businesstoolvault.com/submit/",
+  "category": "Reviews",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Csswinner",
+  "submit_url": "https://www.csswinner.com/submitsite",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Conversiongems",
+  "submit_url": "https://www.conversiongems.com/submit-your-tool",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Cta.gallery",
+  "submit_url": "https://www.cta.gallery/submit",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Cssnectar",
+  "submit_url": "https://cssnectar.com/suggest-site/",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Daily",
+  "submit_url": "https://daily.dev/startups/",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Dark.design",
+  "submit_url": "https://www.dark.design/",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Directory.top",
+  "submit_url": "https://directory.top/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Dir.cx",
+  "submit_url": "https://www.dir.cx/submit-a-listing/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Epictools",
+  "submit_url": "https://epictools.dev/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Elitedir",
+  "submit_url": "https://www.elitedir.com/submit-a-listing.html",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Emojilaunch",
+  "submit_url": "https://emojilaunch.com/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Fewertools",
+  "submit_url": "https://fewertools.com/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Fellowmakers",
+  "submit_url": "https://fellowmakers.app/claim",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Founderstoolkit",
+  "submit_url": "https://founderstoolkit.org/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Flaex.ai",
+  "submit_url": "https://www.flaex.ai/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Flamingodirectory",
+  "submit_url": "https://www.flamingodirectory.com/submit.html",
+  "category": "Reviews",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Freeinstead",
+  "submit_url": "https://freeinstead.app/submit/",
+  "category": "Alternatives",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Foundertools.ai",
+  "submit_url": "https://foundertools.ai/tools/launch/packages",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Flattrendz",
+  "submit_url": "https://vetted.design/submit/",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Link.fountn.design",
+  "submit_url": "https://fountn.notion.site/12a9ddf2478a8058924fe0212fc9d499",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Hero.gallery",
+  "submit_url": "https://hero.gallery/submit",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Hoverstat.es",
+  "submit_url": "https://www.hoverstat.es/submit/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Gets",
+  "submit_url": "https://gets.tools/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Highrankdirectory",
+  "submit_url": "https://www.highrankdirectory.com/submit.php",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Hhlink",
+  "submit_url": "https://www.hhlink.com/%E6%8F%90%E4%BA%A4%E6%96%B0%E7%BD%91%E7%AB%99",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Indieascent",
+  "submit_url": "https://indieascent.com/join",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Indietool",
+  "submit_url": "https://www.indietool.io/pricing#pricing",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Launchdog",
+  "submit_url": "https://launchdog.dev/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Launchaf",
+  "submit_url": "https://launchaf.com/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Launchranked",
+  "submit_url": "https://launchranked.com/launch",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Launchscaler",
+  "submit_url": "https://www.launchscaler.com/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Listicle.fulinlabs",
+  "submit_url": "https://listicle.fulinlabs.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Listmaro",
+  "submit_url": "https://listmaro.com/start",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Llmstxt",
+  "submit_url": "https://llmstxt.site/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Linklowdown",
+  "submit_url": "https://www.linklowdown.com/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Llmstxt.info",
+  "submit_url": "https://llmstxt.info/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Manytools",
+  "submit_url": "https://manytools.com/submit-tool/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Marketinginternetdirectory",
+  "submit_url": "https://www.marketinginternetdirectory.com/submit.php",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Meritdirectory",
+  "submit_url": "https://www.meritdirectory.com/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Microsaas.directory",
+  "submit_url": "https://microsaas.directory/submit-saas",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Nocodefounders",
+  "submit_url": "https://www.nocodefounders.com/list-your-tool",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Postyourbuildideas",
+  "submit_url": "https://postyourbuildideas.com/launch",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Probusinessdirectory",
+  "submit_url": "https://www.probusinessdirectory.com/business/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Prolinkdir",
+  "submit_url": "https://www.prolinkdir.com/submit-a-listing/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Primelinksdirectory",
+  "submit_url": "https://www.primelinksdirectory.com/submit-a-link.html",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Realrank.lol",
+  "submit_url": "https://www.realrank.lol/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "S5-style",
+  "submit_url": "https://www.s5-style.com/submit/guest/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Saasplace",
+  "submit_url": "https://saasplace.io/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Roozna",
+  "submit_url": "https://roozna.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Saaslineup",
+  "submit_url": "https://saaslineup.com/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Saasolution",
+  "submit_url": "https://saasolution.io/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Saashelf",
+  "submit_url": "https://saashelf.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Sellwithboost",
+  "submit_url": "https://sellwithboost.com/submit",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Saasuji",
+  "submit_url": "https://www.saasuji.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Seodatapulse",
+  "submit_url": "https://seodatapulse.com/submit/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Shipboard.live",
+  "submit_url": "https://shipboard.live/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Sitepromotiondirectory",
+  "submit_url": "https://www.sitepromotiondirectory.com/submit.php",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Showmeyoursaas",
+  "submit_url": "https://showmeyoursaas.com/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Siiimple",
+  "submit_url": "https://siiimple.com/submit/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Skylaun.ch",
+  "submit_url": "https://skylaun.ch/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Sitesee",
+  "submit_url": "https://sitesee.co/",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Startupog",
+  "submit_url": "https://startupog.com/submit-your-product",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Startupstools",
+  "submit_url": "https://startupstools.com/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Startupspotting",
+  "submit_url": "https://startupspotting.com/submit-startup",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Startupslab",
+  "submit_url": "https://startupslab.site/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Toolatlas",
+  "submit_url": "https://toolatlas.io/submit/new",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Toolfinder",
+  "submit_url": "https://toolfinder.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Themicrosaasdir",
+  "submit_url": "https://themicrosaasdir.com/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Toolcurio",
+  "submit_url": "https://toolcurio.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Tooldisk",
+  "submit_url": "https://tooldisk.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Tools.cafe",
+  "submit_url": "https://tools.cafe/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Toolfound",
+  "submit_url": "https://toolfound.com/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Tool-list",
+  "submit_url": "https://tool-list.dev/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Unloc",
+  "submit_url": "https://unloc.tools/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Unmatchedstyle",
+  "submit_url": "https://unmatchedstyle.com/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Viesearch",
+  "submit_url": "https://viesearch.com/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Ufind.best",
+  "submit_url": "https://ufind.best/products/create",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Verifieddr",
+  "submit_url": "https://verifieddr.com/signup",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Wayfindio",
+  "submit_url": "https://wayfindio.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Wallof",
+  "submit_url": "https://wallof.tools/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Webguruawards",
+  "submit_url": "https://www.webguruawards.com/site-submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Webapps.directory",
+  "submit_url": "https://webapps.directory/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Wizdir",
+  "submit_url": "https://www.wizdir.com/submit.html",
+  "category": "Reviews",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Yesaas",
+  "submit_url": "https://yesaas.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Webcurate",
+  "submit_url": "https://webcurate.co/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Youmightnotneed",
+  "submit_url": "https://youmightnotneed.co/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Zearches",
+  "submit_url": "https://zearches.com/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Zwdh",
+  "submit_url": "https://www.zwdh.com/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aicompare.ninja",
+  "submit_url": "https://www.aicompare.ninja/eintragen",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Ai.dreamthere.cn",
+  "submit_url": "https://ai.dreamthere.cn/site/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Agentwork",
+  "submit_url": "https://agentwork.tools/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aidevlist",
+  "submit_url": "https://aidevlist.io/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Ai-findr",
+  "submit_url": "https://ai-findr.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aiforbusinesses",
+  "submit_url": "https://www.aiforbusinesses.com/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aiheron",
+  "submit_url": "https://aiheron.com/promote",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Ainavhub",
+  "submit_url": "https://ainavhub.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Ai-search",
+  "submit_url": "https://ai-search.io/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aistack.to",
+  "submit_url": "https://aistack.to/tools/new",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aitogrow",
+  "submit_url": "https://aitogrow.com/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolcenter",
+  "submit_url": "https://aitoolcenter.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolscover",
+  "submit_url": "https://aitoolscover.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolhub",
+  "submit_url": "https://www.gptdemo.net/gpt/add-tool?lg=en",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Ai-tools.techumber",
+  "submit_url": "https://ai-tools.techumber.com/submit-a-tool/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolstime",
+  "submit_url": "https://aitoolstime.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aiboom",
+  "submit_url": "https://aiboom.tools/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aidrips",
+  "submit_url": "https://www.aidrips.com/submit-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aiforme.wiki",
+  "submit_url": "https://aiforme.wiki/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aimarketly",
+  "submit_url": "https://www.aimarketly.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aire.twtools.cc",
+  "submit_url": "https://aire.twtools.cc/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aipure.ai",
+  "submit_url": "https://aipure.ai/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Ainav.cn",
+  "submit_url": "https://www.ainav.cn/%e6%8f%90%e4%ba%a4%e7%bd%91%e7%ab%99",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolly",
+  "submit_url": "https://aitoolly.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aisuperhub",
+  "submit_url": "https://www.aisuperhub.io/ai-tools/submit/free",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolfor",
+  "submit_url": "https://aitoolfor.org/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolpier",
+  "submit_url": "https://aitoolpier.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolsclub",
+  "submit_url": "https://aitoolsclub.com/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aitop-tools",
+  "submit_url": "https://aitop-tools.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Allinai",
+  "submit_url": "https://allinai.tools/ai-tool-submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Apislist",
+  "submit_url": "https://apislist.com/api/add",
+  "category": "Developer tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Anavem",
+  "submit_url": "https://www.anavem.com/submit-a-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aoyii",
+  "submit_url": "https://www.aoyii.com/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aixuanfeng",
+  "submit_url": "https://www.aixuanfeng.com/links/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Artiverse",
+  "submit_url": "https://artiverse.app/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Artificialintelligencetoolslist",
+  "submit_url": "https://www.artificialintelligencetoolslist.com/list-your-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Awesomeaitools",
+  "submit_url": "https://awesomeaitools.com/submit-your-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Bestwebdesigntools",
+  "submit_url": "https://bestwebdesigntools.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Bestaiagents.ai",
+  "submit_url": "https://bestaiagents.ai/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Best-ai",
+  "submit_url": "https://best-ai.org/submit-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Bestaiagents",
+  "submit_url": "https://bestaiagents.org/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Bestaitool",
+  "submit_url": "https://bestaitool.app/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Bestaitools",
+  "submit_url": "https://www.bestaitools.com/tool-suggestion-form/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Bestaitools4u",
+  "submit_url": "https://bestaitools4u.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Hub.dailyzaps",
+  "submit_url": "https://hub.dailyzaps.com/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Delv",
+  "submit_url": "https://delv.tools/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Content-and-marketing",
+  "submit_url": "https://www.content-and-marketing.com/submit-a-tool/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Creati.ai",
+  "submit_url": "https://creati.ai/submit-ai/submit-your-ai/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Comparecamp",
+  "submit_url": "https://comparecamp.com/request-a-review/",
+  "category": "Reviews",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Dir.highlatencylife",
+  "submit_url": "https://dir.highlatencylife.com/submit/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Dir2ai",
+  "submit_url": "https://www.dir2ai.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Devtool",
+  "submit_url": "https://devtool.io/submit-tool",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Discoverthetools",
+  "submit_url": "https://discoverthetools.com/submit-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Early",
+  "submit_url": "https://www.early.tools/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Falcoscan",
+  "submit_url": "https://falcoscan.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Finetools.ai",
+  "submit_url": "https://finetools.ai/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Fullstackai",
+  "submit_url": "https://fullstackai.co/submit-a-tool/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Freeai.run",
+  "submit_url": "https://www.freeai.run/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aitools.flocci.in",
+  "submit_url": "https://aitools.flocci.in/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Hau",
+  "submit_url": "https://hau.xyz/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Gpt3demo",
+  "submit_url": "https://gpt3demo.com/partner/request",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Hiaitools",
+  "submit_url": "https://hiaitools.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Groupify.ai",
+  "submit_url": "https://groupify.ai/new-tool-form",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Idanhe",
+  "submit_url": "https://idanhe.com/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Indapp",
+  "submit_url": "https://indapp.io/en/submit-app/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Intelligency",
+  "submit_url": "https://intelligency.org/submit/company",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Infrabase.ai",
+  "submit_url": "https://infrabase.ai/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Ki-suche",
+  "submit_url": "https://www.ki-suche.io/einreichen",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Kidcreatortools",
+  "submit_url": "https://kidcreatortools.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Kingy.ai",
+  "submit_url": "https://kingy.ai/ai-launches/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Iuu.ai",
+  "submit_url": "https://iuu.ai/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Itirupati",
+  "submit_url": "https://itirupati.com/submit-your-app-tool/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Iseoai",
+  "submit_url": "https://iseoai.com/submit-ai-tools/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Listedai",
+  "submit_url": "https://www.listedai.co/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Listmysaas",
+  "submit_url": "https://listmysaas.xyz/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Llmrelevance",
+  "submit_url": "https://www.llmrelevance.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Navbar.gallery",
+  "submit_url": "https://www.navbar.gallery/submit",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Neoapp.jp",
+  "submit_url": "https://neoapp.jp/for-developers",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Nextool.ai",
+  "submit_url": "https://nextool.ai/submit-a-tool/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Newaiforyou",
+  "submit_url": "https://newaiforyou.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Novatools.ai",
+  "submit_url": "https://novatools.ai/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "One9founders",
+  "submit_url": "https://www.one9founders.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Okeiai",
+  "submit_url": "https://okeiai.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Openstartuplist",
+  "submit_url": "https://openstartuplist.com/",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Opensourcealternatives.to",
+  "submit_url": "https://www.opensourcealternatives.to/submit",
+  "category": "Alternatives",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Opensourcealternative.to",
+  "submit_url": "https://opensourcealternative.to/submit",
+  "category": "Alternatives",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Osalt",
+  "submit_url": "https://osalt.com/suggest",
+  "category": "Alternatives",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Osssoftware",
+  "submit_url": "https://osssoftware.org/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Pwa.directory",
+  "submit_url": "https://pwa.directory/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Powerusers.ai",
+  "submit_url": "https://powerusers.ai/submit-ai-tool/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Seofai",
+  "submit_url": "https://seofai.com/submit-ai-tool/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Scriptbyai",
+  "submit_url": "https://www.scriptbyai.com/submit-resources/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Spacebandits",
+  "submit_url": "https://www.spacebandits.io/submit",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Ynteractive",
+  "submit_url": "https://ynteractive.com/for-makers",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Stork.ai",
+  "submit_url": "https://www.stork.ai/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "T0ai",
+  "submit_url": "https://t0ai.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Superaitools",
+  "submit_url": "https://www.superaitools.io/submit-a-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Tap4.ai",
+  "submit_url": "https://tap4.ai/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Thatsmy.ai",
+  "submit_url": "https://thatsmy.ai/submit-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Thenextai",
+  "submit_url": "https://www.thenextai.com/submit-ai-tool/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Thetoolbus.ai",
+  "submit_url": "https://www.thetoolbus.ai/ai-tools/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Thedevtoolslist",
+  "submit_url": "https://thedevtoolslist.com/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Tooljunction",
+  "submit_url": "https://www.tooljunction.io/list-your-product",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Toolbloom.ai",
+  "submit_url": "https://toolbloom.ai/en/submit-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Tooloteca",
+  "submit_url": "https://tooloteca.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Toolsmap",
+  "submit_url": "https://www.toolsmap.com/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Toolvault.launchyard",
+  "submit_url": "https://toolvault.launchyard.app/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Toools.design",
+  "submit_url": "https://www.toools.design/submission",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Toolsapp.cc",
+  "submit_url": "https://toolsapp.cc/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Toolsify.ai",
+  "submit_url": "https://toolsify.ai/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Toolifai",
+  "submit_url": "https://www.toolifai.com/service/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Vibeshelf.pages",
+  "submit_url": "https://vibeshelf.pages.dev/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Whatisaitools",
+  "submit_url": "https://whatisaitools.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Websiterating",
+  "submit_url": "https://www.websiterating.com/submit/",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Youtools.ai",
+  "submit_url": "https://youtools.ai/submit-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aiagentsverse",
+  "submit_url": "https://aiagentsverse.com/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Zplatform.ai",
+  "submit_url": "https://zplatform.ai/submit-ai-tool/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolsforme",
+  "submit_url": "https://aitoolsforme.com/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aibesttop",
+  "submit_url": "https://aibesttop.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aiapps",
+  "submit_url": "https://www.aiapps.com/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "DirectoryHunt",
+  "submit_url": "https://directoryhunt.org/submit/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Genaiprism",
+  "submit_url": "https://www.genaiprism.site/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Go-publicly",
+  "submit_url": "https://go-publicly.com/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Indexflow.tech",
+  "submit_url": "https://indexflow.tech/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launch.cab",
+  "submit_url": "https://launch.cab/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Okay.directory",
+  "submit_url": "https://okay.directory/submit/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Ls.saasgrave",
+  "submit_url": "https://ls.saasgrave.org/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Showstartup.sahilkhan",
+  "submit_url": "https://showstartup.com/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Selljam.ai",
+  "submit_url": "https://selljam.ai/directory/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Toolhunt",
+  "submit_url": "https://toolhunt.io/submit/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Topaitools",
+  "submit_url": "https://topaitools.net/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Topsimilarsites",
+  "submit_url": "https://www.topsimilarsites.com/add",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Theiphonemom",
+  "submit_url": "https://www.bestfive.com.au/best-apps-for-kids/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "LinkDR",
+  "submit_url": "https://linkdr.com/",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Marsx",
+  "submit_url": "https://marsx.dev/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Shapelessai",
+  "submit_url": "https://shapelessai.com/ai-tools/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Awesome",
+  "submit_url": "https://awesome.tools/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Zivvi",
+  "submit_url": "https://zivvi.app/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Codetrendy",
+  "submit_url": "https://codetrendy.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Mediapronet",
+  "submit_url": "https://mediapronet.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Sitepatent",
+  "submit_url": "https://sitepatent.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Nowfound",
+  "submit_url": "https://nowfound.app/add",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Thetoolsverse",
+  "submit_url": "https://thetoolsverse.com/submit-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "AI Website Directory",
+  "submit_url": "https://aiwebsitedirectory.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Noetio",
+  "submit_url": "https://noetio.com/ai-marketing-tools/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Annuaire startup gratuit",
+  "submit_url": "https://unikt.fr/soumettre",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolsdirectory.si",
+  "submit_url": "https://aitoolsdirectory.si/submit.php",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Whatsthebigdata",
+  "submit_url": "https://whatsthebigdata.com/submit-new-ai-tool/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "PromoteHour",
+  "submit_url": "https://promotehour.com/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aidirectory",
+  "submit_url": "https://aidirectory.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Devcastle",
+  "submit_url": "https://devcastle.dev/sign-in?callbackUrl=%2Flaunchpad%2Fnew-product",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Firstlook",
+  "submit_url": "https://firstlook.tools/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Hunt0",
+  "submit_url": "https://hunt0.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Huntscreens",
+  "submit_url": "https://huntscreens.com/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Index.dodopayments",
+  "submit_url": "https://index.dodopayments.com/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Indexall",
+  "submit_url": "https://indexall.io/submit/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Jayde",
+  "submit_url": "https://www.jayde.com/submit.html",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Junkstartups",
+  "submit_url": "https://junkstartups.com/submit",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Tools.landin.page",
+  "submit_url": "https://tools.landin.page/submittools",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Kittylaunch",
+  "submit_url": "https://kittylaunch.com/new/product",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Landingpage.fyi",
+  "submit_url": "https://www.landingpage.fyi/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Landing.gallery",
+  "submit_url": "https://www.landing.gallery/submit",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launches",
+  "submit_url": "https://launches.app/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Minimal.gallery",
+  "submit_url": "https://minimal.gallery/submit/",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Navs Site",
+  "submit_url": "https://navs.site/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Mergeek",
+  "submit_url": "https://mergeek.com/zh/publish_project",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Ogimage.gallery",
+  "submit_url": "https://www.ogimage.gallery/submit",
+  "category": "Design gallery",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Onepagelove",
+  "submit_url": "https://onepagelove.com/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Productperch",
+  "submit_url": "https://productperch.com/submit/",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Qualityinternetdirectory",
+  "submit_url": "https://www.qualityinternetdirectory.com/submit.php",
+  "category": "General",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Pushmyproject",
+  "submit_url": "https://pushmyproject.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Rankdirs",
+  "submit_url": "https://rankdirs.com/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Softwareontheweb",
+  "submit_url": "https://softwareontheweb.com/add-product",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Startuptile",
+  "submit_url": "https://startuptile.com/payg/pay",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Startupsea",
+  "submit_url": "http://www.startupsea.com/p/submit-startup.html",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Submitstartup",
+  "submit_url": "https://submitstartup.io/submit",
+  "category": "Startup directory",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Swipetolaunch",
+  "submit_url": "https://swipetolaunch.com/submit",
+  "category": "Launch board",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Techtrendin",
+  "submit_url": "https://www.techtrendin.com/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Tools8020",
+  "submit_url": "https://tools8020.com/submit/",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Agentlaunch",
+  "submit_url": "https://agentlaunch.tools/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Agents",
+  "submit_url": "https://agents.net/submit-your-agent",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aiworkflow",
+  "submit_url": "https://aiworkflow.tools/submit/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Agentsindex.ai",
+  "submit_url": "https://agentsindex.ai/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Ai-powered",
+  "submit_url": "https://ai-powered.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aiai",
+  "submit_url": "https://aiai.tools/submit-ai-tool",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Ai138",
+  "submit_url": "https://www.ai138.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aidirectory",
+  "submit_url": "https://www.aidirectory.org/user-submit/",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Checked",
+  "submit_url": "https://checked.tools/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Mcpmarket",
+  "submit_url": "https://mcpmarket.com/submit",
+  "category": "Developer tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Maomu",
+  "submit_url": "https://maomu.com/service/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Mcp",
+  "submit_url": "https://mcp.so/submit",
+  "category": "Developer tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Mcpservers",
+  "submit_url": "https://mcpservers.org/submit",
+  "category": "Developer tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Mcpub",
+  "submit_url": "https://mcpub.dev/",
+  "category": "Developer tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Mcpbundles",
+  "submit_url": "https://www.mcpbundles.com/mcp-analysis?intent=publish",
+  "category": "Developer tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Library.phygital.plus",
+  "submit_url": "https://library.phygital.plus/tool-submission",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Popwebtools",
+  "submit_url": "https://www.popwebtools.com/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Right-ai",
+  "submit_url": "https://right-ai.com/submit",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Saastore.ai",
+  "submit_url": "https://saastore.ai/signup/seller",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Toptool",
+  "submit_url": "https://www.toptool.app/en/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Totool.cc",
+  "submit_url": "https://totool.cc/submit",
+  "category": "SaaS catalog",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Trustpilot",
+  "submit_url": "https://signup.business.trustpilot.com/create-account",
+  "category": "Reviews",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Dropyourai",
+  "submit_url": "https://www.dropyourai.com/pricing",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "none",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Opensourceprojects.cc",
+  "submit_url": "https://opensourceprojects.cc/submit",
+  "category": "General",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Gptshunter",
+  "submit_url": "https://www.gptshunter.com/",
+  "category": "AI tools",
+  "auth": "none",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "SaaSurf",
+  "submit_url": "https://saasurf.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 99
+ },
+ {
+  "name": "Open Launch",
+  "submit_url": "https://openlaunch.ai/projects/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 99
+ },
+ {
+  "name": "StartupBase",
+  "submit_url": "https://startupbase.io/submit",
+  "category": "Startup directory",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 17
+ },
+ {
+  "name": "AlternativeTo",
+  "submit_url": "https://alternativeto.net/manage-item/",
+  "category": "Alternatives",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 13
+ },
+ {
+  "name": "Indie Hackers (Products)",
+  "submit_url": "https://www.indiehackers.com/products/new",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 12
+ },
+ {
+  "name": "StackShare",
+  "submit_url": "https://stackshare.io/",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 12
+ },
+ {
+  "name": "LaunchIgniter",
+  "submit_url": "https://launchigniter.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 11
+ },
+ {
+  "name": "DevHunt",
+  "submit_url": "https://devhunt.org/account/tools/new",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 11
+ },
+ {
+  "name": "G2",
+  "submit_url": "https://www.g2.com/products/new",
+  "category": "Reviews",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 10
+ },
+ {
+  "name": "Land-book",
+  "submit_url": "https://land-book.com/websites/new",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 10
+ },
+ {
+  "name": "Hacker News (Show HN)",
+  "submit_url": "https://news.ycombinator.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 9
+ },
+ {
+  "name": "Fazier",
+  "submit_url": "https://fazier.com/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 8
+ },
+ {
+  "name": "TinyLaunch",
+  "submit_url": "https://www.tinylaunch.com/",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 8
+ },
+ {
+  "name": "Indie Hunt",
+  "submit_url": "https://indiehunt.io/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 7
+ },
+ {
+  "name": "PromoteProject",
+  "submit_url": "https://www.promoteproject.com/submit-startup",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 7
+ },
+ {
+  "name": "Toolkitly",
+  "submit_url": "https://toolkitly.com/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 6
+ },
+ {
+  "name": "Openhunts",
+  "submit_url": "https://openhunts.com/projects/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 6
+ },
+ {
+  "name": "AI For Developers",
+  "submit_url": "https://aifordevelopers.org/submit",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 6
+ },
+ {
+  "name": "LaunchVault",
+  "submit_url": "https://www.launchvault.dev/",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 5
+ },
+ {
+  "name": "Findmyaitool",
+  "submit_url": "https://findmyaitool.com/submit-tool",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 5
+ },
+ {
+  "name": "Productivity.directory",
+  "submit_url": "https://productivity.directory/s/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 5
+ },
+ {
+  "name": "StartupTrusted",
+  "submit_url": "https://startuptrusted.com/",
+  "category": "Startup directory",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 5
+ },
+ {
+  "name": "Ventureradar",
+  "submit_url": "https://www.ventureradar.com/add_company?stage=0",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 5
+ },
+ {
+  "name": "Growthjunkie",
+  "submit_url": "http://growthjunkie.com/add-a-listing/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 5
+ },
+ {
+  "name": "Findly",
+  "submit_url": "https://findly.tools/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 5
+ },
+ {
+  "name": "Join",
+  "submit_url": "https://saasaitools.com/join/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 5
+ },
+ {
+  "name": "TapRefer",
+  "submit_url": "https://taprefer.com/submit-affiliate-program-online/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Getworm",
+  "submit_url": "https://getworm.com/submit-startup",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Uno",
+  "submit_url": "https://uno.directory/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Webspot",
+  "submit_url": "https://webspot.app/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "10words",
+  "submit_url": "https://10words.io/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Starter Story",
+  "submit_url": "https://www.starterstory.com/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 4
+ },
+ {
+  "name": "Opentools.ai",
+  "submit_url": "https://opentools.ai/friends/launch-tool",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 4
+ },
+ {
+  "name": "Aihuntlist",
+  "submit_url": "https://aihuntlist.com/submission/new",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Aiagentstore.ai",
+  "submit_url": "https://aiagentstore.ai/new-agent",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Makerpad",
+  "submit_url": "https://www.makerpad.co/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "BetaTesting",
+  "submit_url": "https://betatesting.com/beta-testing",
+  "category": "Design gallery",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 4
+ },
+ {
+  "name": "Firsto",
+  "submit_url": "https://firsto.co/projects/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Startup Fame",
+  "submit_url": "https://startupfa.me/submit",
+  "category": "Startup directory",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Makerhunt",
+  "submit_url": "https://makerhunt.io/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Sidehunt",
+  "submit_url": "https://sidehunt.io/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Toolfame",
+  "submit_url": "https://toolfame.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Softwareworld",
+  "submit_url": "https://www.softwareworld.co/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 4
+ },
+ {
+  "name": "Whattheai",
+  "submit_url": "https://whattheai.tech/submit",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "B2B Stack",
+  "submit_url": "https://www.b2bstack.com.br/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Openfuture.ai",
+  "submit_url": "https://openfuture.ai/submit-tool",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "NoonLaunch",
+  "submit_url": "https://noonlaunch.com/",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 4
+ },
+ {
+  "name": "Nxgntools",
+  "submit_url": "https://www.nxgntools.com/",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 4
+ },
+ {
+  "name": "Launchpadindia",
+  "submit_url": "https://launchpadindia.co/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Makerlist",
+  "submit_url": "https://makerlist.io/",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "OpenAlternative",
+  "submit_url": "https://openalternative.co/submit",
+  "category": "Alternatives",
+  "auth": "google",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "AI Library",
+  "submit_url": "https://www.theailibrary.co/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Agenthunter",
+  "submit_url": "https://www.agenthunter.io/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Desifounder",
+  "submit_url": "https://desifounder.com/spotlight",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Aiagentslisting",
+  "submit_url": "https://aiagentslisting.com/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "E27",
+  "submit_url": "https://e27.co/?redirect=aHR0cHM6Ly9lMjcuY28vc3RhcnR1cC9jcmVhdGUvcHJvZmlsZQ==&notlogin=1",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 3
+ },
+ {
+  "name": "Innmind",
+  "submit_url": "https://app.innmind.com/register",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Resource",
+  "submit_url": "https://resource.fyi/account/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "TinyShelf",
+  "submit_url": "https://www.tinyshelf.co/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Whatlaunched",
+  "submit_url": "https://whatlaunched.today/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "WIP",
+  "submit_url": "https://wip.co/settings/projects/new",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Devpages",
+  "submit_url": "https://devpages.io/submit-a-tool",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Crowdreviews",
+  "submit_url": "https://www.crowdreviews.com/",
+  "category": "Reviews",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Publicprompts.art",
+  "submit_url": "https://www.publicprompts.art/submit",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 3
+ },
+ {
+  "name": "Startups.watch",
+  "submit_url": "http://startups.watch/startups/new",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Usefuturestack",
+  "submit_url": "https://www.usefuturestack.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "NoCodeList",
+  "submit_url": "https://nocodelist.co/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Fastlaunch",
+  "submit_url": "https://fastlaunch.io/projects/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Direct2app",
+  "submit_url": "https://www.direct2app.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Foundr.ai",
+  "submit_url": "https://foundr.ai/submit",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Open-Launch",
+  "submit_url": "https://open-launch.com/",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Techendo",
+  "submit_url": "https://techendo.com/beta/add",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Zumvu",
+  "submit_url": "https://zumvu.com/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Trendystartups",
+  "submit_url": "https://trendystartups.com/",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 3
+ },
+ {
+  "name": "Applauncher",
+  "submit_url": "https://www.applauncher.io/launch/create",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "SoloLaunches",
+  "submit_url": "https://www.sololaunches.com/",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Startup Benchmarks",
+  "submit_url": "https://www.startupbenchmarks.com/",
+  "category": "Startup directory",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Buy Sell Startups Index",
+  "submit_url": "https://www.buysellstartups.com/startup-index",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Basedtools.ai",
+  "submit_url": "https://www.basedtools.ai/submit",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "New comparison",
+  "submit_url": "https://althunt.io/new",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Askaiforit",
+  "submit_url": "https://askaiforit.com/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Azn8",
+  "submit_url": "https://azn8.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Betterlaunch",
+  "submit_url": "https://www.betterlaunch.co/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Bowora",
+  "submit_url": "https://bowora.com/register",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "BuildHop",
+  "submit_url": "https://buildhop.io/app/create",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Builtbyindies",
+  "submit_url": "https://builtbyindies.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Businesshunt",
+  "submit_url": "https://businesshunt.co/businesses/add",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Divvlaunches",
+  "submit_url": "https://www.divvlaunches.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Discoverlaunches",
+  "submit_url": "https://discoverlaunches.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Signup",
+  "submit_url": "https://www.foundrlist.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Indielaunch",
+  "submit_url": "https://indielaunch.dev/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Liftoapp",
+  "submit_url": "https://liftoapp.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Makerora",
+  "submit_url": "https://themakerora.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Maqtoob",
+  "submit_url": "https://maqtoob.com/software-submit-page/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Welcome back",
+  "submit_url": "https://www.oribisoft.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Prolaunch",
+  "submit_url": "https://prolaunch.net/projects/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Saaspa.ge",
+  "submit_url": "https://www.saaspa.ge/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Saaspo",
+  "submit_url": "https://saaspo.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Saasfame",
+  "submit_url": "https://saasfame.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Saasquirrel",
+  "submit_url": "https://www.saasquirrel.com/?auth=login&next=%2Fsubmit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Scrolllaunch",
+  "submit_url": "https://www.scrolllaunch.com/dashboard/products/new",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "ShipNLaunch",
+  "submit_url": "https://www.shipnlaunch.com/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Shipybara",
+  "submit_url": "https://shipybara.com/projects/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Startup",
+  "submit_url": "https://www.startup.sx/submit",
+  "category": "Startup directory",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Thehackstack",
+  "submit_url": "https://thehackstack.com/add-product",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Toolsnocode",
+  "submit_url": "https://toolsnocode.com/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Versily",
+  "submit_url": "https://versily.com/start/product",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "WeekHack",
+  "submit_url": "https://www.weekhack.com/launches/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Aidude.info",
+  "submit_url": "https://aidude.info/submit-your-tool",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Aihubs.ai",
+  "submit_url": "https://aihubs.ai/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Aitoolsradar",
+  "submit_url": "https://aitoolsradar.com/en/submit",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Aitoolsup",
+  "submit_url": "https://aitoolsup.com/submit-tool/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Devresourc.es",
+  "submit_url": "https://devresourc.es/?sign-in=true",
+  "category": "Developer tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Easysaveai",
+  "submit_url": "https://easysaveai.com/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Flowtools",
+  "submit_url": "https://www.flowtools.co/submit",
+  "category": "SaaS catalog",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Followx",
+  "submit_url": "https://followx.today/projects/new",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Launchpact",
+  "submit_url": "https://www.launchpact.io/launches/new",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Payonceapps",
+  "submit_url": "https://payonceapps.com/submit",
+  "category": "SaaS catalog",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Sidebar",
+  "submit_url": "https://sidebar.io/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Startupaideas",
+  "submit_url": "https://startupaideas.com/submit",
+  "category": "Startup directory",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Theaisurf",
+  "submit_url": "https://theaisurf.com/pricing-plan/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Toolradar",
+  "submit_url": "https://toolradar.com/company/submit",
+  "category": "SaaS catalog",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Toolscout.ai",
+  "submit_url": "https://toolscout.ai/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Weliketools",
+  "submit_url": "https://weliketools.com/submit",
+  "category": "SaaS catalog",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Turbo0",
+  "submit_url": "https://turbo0.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Findanaitools",
+  "submit_url": "https://findanaitools.com/",
+  "category": "SaaS catalog",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Havnai",
+  "submit_url": "https://havnai.com/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Launchyourgem",
+  "submit_url": "https://launchyourgem.com/welcome",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Solopush",
+  "submit_url": "https://solopush.com/",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "DevHub",
+  "submit_url": "https://devhub.best/",
+  "category": "Developer tools",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Sideprojects",
+  "submit_url": "http://sideprojects.net/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Thepopularapps",
+  "submit_url": "https://www.thepopularapps.com/submit-app/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Debutpin",
+  "submit_url": "https://debutpin.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Devpost",
+  "submit_url": "https://devpost.com/software/new",
+  "category": "Developer tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Findstack",
+  "submit_url": "https://www.findstack.com/products/add/new",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "GreenRocket",
+  "submit_url": "https://greenrocket.app/create",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Huzzler",
+  "submit_url": "https://huzzler.so/products/create",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Launch",
+  "submit_url": "https://trylaunch.ai/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Navfolders",
+  "submit_url": "https://navfolders.com/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Productfame",
+  "submit_url": "https://productfame.com/products/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Productsboost",
+  "submit_url": "https://productsboost.com/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Rankcert",
+  "submit_url": "https://rankcert.com/home/products/new",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Stackboo",
+  "submit_url": "https://stackboo.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Startupeurope",
+  "submit_url": "https://startupeurope.net/users/join.php",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Submitmysaas",
+  "submit_url": "https://submitmysaas.com/projects/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "My account",
+  "submit_url": "https://www.superlaun.ch/dashboard/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Superlaunchlist",
+  "submit_url": "https://superlaunchlist.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Tekpon",
+  "submit_url": "https://tekpon.com/get-listed/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 2
+ },
+ {
+  "name": "Romanianstartups",
+  "submit_url": "https://www.romanianstartups.com/register/",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Trust-revenue",
+  "submit_url": "https://trust-revenue.com/dashboard/startup",
+  "category": "General",
+  "auth": "google",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "TrustRoas",
+  "submit_url": "https://trustroas.com/add-store",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Glassdoor",
+  "submit_url": "https://www.glassdoor.co.in/index.htm?countryRedirect=true",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Ezwebdirectory",
+  "submit_url": "https://ezwebdirectory.com/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 2
+ },
+ {
+  "name": "Startup India (DPIIT)",
+  "submit_url": "https://www.startupindia.gov.in/",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Quora",
+  "submit_url": "https://www.quora.com/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "10words",
+  "submit_url": "https://app.10words.io/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "600",
+  "submit_url": "https://600.tools/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "21st",
+  "submit_url": "https://21st.tools/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Actuallygoodtools",
+  "submit_url": "https://actuallygoodtools.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolslister",
+  "submit_url": "https://aitoolslister.com/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Antdirectory",
+  "submit_url": "https://antdirectory.com/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Arcapush",
+  "submit_url": "https://arcapush.com/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Bestsites.si",
+  "submit_url": "https://bestsites.si/en/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Boostdomainrating",
+  "submit_url": "https://boostdomainrating.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Bizindexer",
+  "submit_url": "https://www.bizindexer.com/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Bro.directory",
+  "submit_url": "https://bro.directory/products/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Brivoy",
+  "submit_url": "https://brivoy.com/product/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Bizwebdirectory",
+  "submit_url": "https://www.bizwebdirectory.com/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Builderoom",
+  "submit_url": "https://www.builderoom.com/en/submit",
+  "category": "Design gallery",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Builtbyme",
+  "submit_url": "https://builtbyme.io/submit",
+  "category": "Design gallery",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Clapstorm",
+  "submit_url": "https://www.clapstorm.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Curated.design",
+  "submit_url": "https://curated.design/placement-status/",
+  "category": "Design gallery",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Daniellaunches",
+  "submit_url": "https://daniellaunches.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Promotebusinessdirectory",
+  "submit_url": "https://promotebusinessdirectory.com/submit.php",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Directree",
+  "submit_url": "https://www.directree.io/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Dirs.cc",
+  "submit_url": "https://dirs.cc/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Directoryhunt",
+  "submit_url": "https://directoryhunt.com/",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Domainrating.lol",
+  "submit_url": "https://domainrating.lol/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Discoverly.tech",
+  "submit_url": "https://discoverly.tech/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Discovernewtools",
+  "submit_url": "https://discovernewtools.com/projects/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Earlylaunch",
+  "submit_url": "https://earlylaunch.co/submit/",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Findlaunchsites",
+  "submit_url": "https://www.findlaunchsites.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Findindieapps",
+  "submit_url": "https://www.findindieapps.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Featuredtool",
+  "submit_url": "https://featuredtool.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Everfeatured",
+  "submit_url": "https://www.everfeatured.com/pricing",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Founder.best",
+  "submit_url": "https://www.founder.best/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Founders.page",
+  "submit_url": "https://www.founders.page/signup",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Indie-builds",
+  "submit_url": "https://indie-builds.com/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Iii.social",
+  "submit_url": "https://iii.social/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Indie Deals",
+  "submit_url": "https://indie.deals/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Indiehub.best",
+  "submit_url": "https://indiehub.best/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Indieshowcase",
+  "submit_url": "https://indieshowcase.io/pricing",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchranking",
+  "submit_url": "https://launchranking.com/projects/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchorbit",
+  "submit_url": "https://launchorbit.co/create",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchpadly",
+  "submit_url": "https://launchpadly.co/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Launchpad.ms",
+  "submit_url": "https://launchpad.ms/projects/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchpaddock",
+  "submit_url": "https://launchpaddock.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchstall",
+  "submit_url": "https://launchstall.com/launch",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Launchvoid",
+  "submit_url": "https://www.launchvoid.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Letslaunch.today",
+  "submit_url": "https://letslaunch.today/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Listpitch",
+  "submit_url": "https://listpitch.com/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Linksalad",
+  "submit_url": "https://linksalad.me/projects/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Maidensail",
+  "submit_url": "https://maidensail.com/submit/basics",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Madelaunch",
+  "submit_url": "https://madelaunch.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Megalaun.ch",
+  "submit_url": "https://megalaun.ch/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Microhunts",
+  "submit_url": "https://microhunts.com/projects/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Microsaasdirectory",
+  "submit_url": "https://microsaasdirectory.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Orpetron",
+  "submit_url": "https://orpetron.com/submit-site/?plan=free&orp_modal=login",
+  "category": "Design gallery",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Pavelaunch",
+  "submit_url": "https://www.pavelaunch.com/",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Producthot",
+  "submit_url": "https://producthot.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Productinspire",
+  "submit_url": "https://www.productinspire.com/register",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Productlaunchify",
+  "submit_url": "https://www.productlaunchify.com/dashboard",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Rankinpublic",
+  "submit_url": "https://rankinpublic.xyz/launch",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Resourceshunt",
+  "submit_url": "https://resourceshunt.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Saascurate",
+  "submit_url": "https://www.saascurate.com/promote",
+  "category": "SaaS catalog",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Saasaur",
+  "submit_url": "https://saasaur.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Saaslocator",
+  "submit_url": "https://saaslocator.net/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Saashammer",
+  "submit_url": "https://saashammer.net/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Saashunt.best",
+  "submit_url": "https://saashunt.best/projects/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Saastool",
+  "submit_url": "https://saastool.site/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Saasterminal",
+  "submit_url": "https://saasterminal.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Sameproduct",
+  "submit_url": "https://sameproduct.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Semilaunch",
+  "submit_url": "https://semilaunch.com/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Seailife",
+  "submit_url": "https://seailife.com/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Sharefast",
+  "submit_url": "https://sharefast.co/submit",
+  "category": "SaaS catalog",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Shiporsleep",
+  "submit_url": "https://shiporsleep.com/register",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Shipstry",
+  "submit_url": "https://shipstry.com/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Shipthing",
+  "submit_url": "https://shipthing.com/projects/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Shipyardhq",
+  "submit_url": "https://shipyardhq.dev/member/products/add",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Shipycorn",
+  "submit_url": "https://shipycorn.com/projects/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Shortlistsaas",
+  "submit_url": "https://shortlistsaas.com/for-founders",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Showmysites",
+  "submit_url": "https://www.showmysites.com/my-websites/create/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Showbuild",
+  "submit_url": "https://showbuild.co/",
+  "category": "Design gallery",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Startupjuicer",
+  "submit_url": "https://startupjuicer.com/submit",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Startuporbit",
+  "submit_url": "https://startuporbit.app/submit",
+  "category": "SaaS catalog",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Startuptostartup",
+  "submit_url": "https://startuptostartup.com/submit",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Stayup.lol",
+  "submit_url": "https://stayup.lol/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Stellarlaunch",
+  "submit_url": "https://www.stellarlaunch.org/projects/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Submithunt",
+  "submit_url": "https://www.submithunt.com/submit",
+  "category": "Alternatives",
+  "auth": "google",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Thistools",
+  "submit_url": "https://thistools.app/projects/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Thelaunchstory",
+  "submit_url": "https://thelaunchstory.com/new",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Topsaasdirectories",
+  "submit_url": "https://www.topsaasdirectories.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Ufindly",
+  "submit_url": "https://ufindly.com/pricing",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Utilportal",
+  "submit_url": "https://utilportal.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Usefulshelf",
+  "submit_url": "https://usefulshelf.co/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Viberank",
+  "submit_url": "https://viberank.dev/",
+  "category": "SaaS catalog",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Webdesignernews",
+  "submit_url": "https://www.webdesignernews.com/advertise",
+  "category": "Design gallery",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Votekicker",
+  "submit_url": "https://votekicker.com/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Webcatalog",
+  "submit_url": "https://webcatalog.io/en/apps/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Website.show",
+  "submit_url": "https://www.website.show/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Pulse.welodge.co.zw",
+  "submit_url": "https://pulse.welodge.co.zw/app/startups/new",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Weeklylaunches",
+  "submit_url": "https://weeklylaunches.com/",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Yo.directory",
+  "submit_url": "https://yo.directory/pricing",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Yourfirst",
+  "submit_url": "https://yourfirst.app/projects/submit",
+  "category": "SaaS catalog",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Wonderlaunch",
+  "submit_url": "https://wonderlaunch.app/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Xinquji",
+  "submit_url": "https://xinquji.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Agentwise",
+  "submit_url": "https://agentwise.org/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Trillionagent",
+  "submit_url": "https://trillionagent.com/register-agent/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aifinderplus",
+  "submit_url": "https://aifinderplus.com/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aijet.cc",
+  "submit_url": "https://aijet.cc/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Ailaunch.space",
+  "submit_url": "https://ailaunch.space/submit?plan=standard",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aioftheday",
+  "submit_url": "https://aioftheday.com/submit-a-tool",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Ai-saas",
+  "submit_url": "https://ai-saas.org/projects/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolszone",
+  "submit_url": "https://aitoolszone.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aifinder",
+  "submit_url": "https://www.aifinder.site/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aigclist",
+  "submit_url": "https://aigclist.com/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aiindex",
+  "submit_url": "https://aiindex.tools/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aihunt",
+  "submit_url": "https://aihunt.app/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aidirectory.website",
+  "submit_url": "https://aidirectory.website/submit",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Ainewtool",
+  "submit_url": "https://ainewtool.site/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aisofto",
+  "submit_url": "https://aisofto.com/submit/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolbox.fyi",
+  "submit_url": "https://aitoolbox.fyi/en/submit-tool",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolhunt",
+  "submit_url": "https://aitoolhunt.co/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolfame",
+  "submit_url": "https://aitoolfame.com/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolzi",
+  "submit_url": "https://aitoolzi.com/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aitrendytools",
+  "submit_url": "https://aitrendytools.com/submit-a-tool",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "yes",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Aitoolsobserver",
+  "submit_url": "https://aitoolsobserver.com/submit/add-url/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Curateclick",
+  "submit_url": "https://curateclick.com/submit?package=free",
+  "category": "SaaS catalog",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Directoryforai",
+  "submit_url": "https://directoryforai.com/submit-tool/",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Devsuite",
+  "submit_url": "https://devsuite.co/submit",
+  "category": "Developer tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Toolsaiapp",
+  "submit_url": "https://toolsaiapp.com/submit-your-ai-tool/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Effecthub",
+  "submit_url": "https://effecthub.net/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Fastpedia",
+  "submit_url": "https://fastpedia.io/submit/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Firstusers.tech",
+  "submit_url": "https://www.firstusers.tech/dashboard/submit-startup",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Genai.works",
+  "submit_url": "https://genai.works/applications",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Genify",
+  "submit_url": "https://genify.dev/submit",
+  "category": "Developer tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Hot100.ai",
+  "submit_url": "https://www.hot100.ai/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Indexof.ai",
+  "submit_url": "https://indexof.ai/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Hrefgo",
+  "submit_url": "https://aicrazy.org/submit-tool",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Indiehustles",
+  "submit_url": "https://indiehustles.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Nextweekai",
+  "submit_url": "https://nextweekai.com/submit/",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Orynth",
+  "submit_url": "https://www.orynth.dev/",
+  "category": "Developer tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Openpedia",
+  "submit_url": "https://openpedia.io/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Publicapis",
+  "submit_url": "https://publicapis.dev/?sign-in=true",
+  "category": "Developer tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Provenexpert",
+  "submit_url": "https://www.provenexpert.com/en-us/register/",
+  "category": "Reviews",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Powerfulai",
+  "submit_url": "https://www.powerfulai.tools/",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Productdirs",
+  "submit_url": "https://productdirs.com/projects/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Seekais",
+  "submit_url": "https://seekais.com/submit",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Seewhatnewai",
+  "submit_url": "https://www.seewhatnewai.com/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Biz.smartcustomer",
+  "submit_url": "https://biz.smartcustomer.com/register",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Partners.spotsaas",
+  "submit_url": "https://partners.spotsaas.com/register",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Somi.ai",
+  "submit_url": "https://somi.ai/submit?new=true",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Startupvideos",
+  "submit_url": "https://startupvideos.com/submit",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Toolnest.ai",
+  "submit_url": "https://toolnest.ai/submit-tool",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Toolhunter.ai",
+  "submit_url": "https://toolhunter.ai/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Toolrain",
+  "submit_url": "https://toolrain.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Tooluck",
+  "submit_url": "https://tooluck.org/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Vibehacker",
+  "submit_url": "https://vibehacker.com/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Vkmoai",
+  "submit_url": "https://www.vkmoai.com/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Yizhan.club",
+  "submit_url": "https://yizhan.club/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Wtai.cc",
+  "submit_url": "https://wtai.cc/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aicorner",
+  "submit_url": "https://aicorner.net/submit-tool",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Airegisters",
+  "submit_url": "https://airegisters.com/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Any-api",
+  "submit_url": "https://marketplace.apilayer.com/?utm_source=any-api&utm_medium=any-api-redirection&utm_campaign=any-api-redirection",
+  "category": "Developer tools",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Faslaunch",
+  "submit_url": "https://faslaunch.com/",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Indiedev",
+  "submit_url": "https://indiedev.tools/",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Spaceofai",
+  "submit_url": "https://spaceofai.tools/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Spotmy",
+  "submit_url": "https://spotmy.app/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Startupdirectory",
+  "submit_url": "https://startupdirectory.net/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Designernews",
+  "submit_url": "https://designernews.co/submit",
+  "category": "Design gallery",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "G2crowd",
+  "submit_url": "https://www.g2crowd.com/products/new",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Portal.10words",
+  "submit_url": "http://portal.10words.io/submissions/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Makerhunt",
+  "submit_url": "https://www.makerhunt.space/projects/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchef",
+  "submit_url": "https://launchef.com/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchfill",
+  "submit_url": "https://launchfill.com/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Betaneon",
+  "submit_url": "https://betaneon.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "CazaProducto",
+  "submit_url": "https://cazaproducto.com/productos/new",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Maker account",
+  "submit_url": "https://launchmori.com/account/new",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Makeitla",
+  "submit_url": "https://www.makeitla.st/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Shipx",
+  "submit_url": "https://shipx.live/launch",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Peak Startups",
+  "submit_url": "https://peakstartups.com/launch",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Aixcollection",
+  "submit_url": "https://aixcollection.com/",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Goodaitools",
+  "submit_url": "https://goodaitools.com/",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Dayslaunch",
+  "submit_url": "https://dayslaunch.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Dealmyapp",
+  "submit_url": "https://dealmyapp.com/list",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Digitool",
+  "submit_url": "https://digitool.co/submit/submit-tool/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Findalternate",
+  "submit_url": "https://findalternate.com/missingProduct",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Goodtool.online",
+  "submit_url": "https://goodtool.online/pricing",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Hotools",
+  "submit_url": "https://hotools.com/pricing",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Huntstartup",
+  "submit_url": "https://huntstartup.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Sell.g2",
+  "submit_url": "https://sell.g2.com/create-a-profile",
+  "category": "Reviews",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Ideakiln",
+  "submit_url": "https://ideakiln.com/dashboard/submit-idea",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Inlinkswetrust",
+  "submit_url": "https://inlinkswetrust.com/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Indiedeveloper",
+  "submit_url": "https://www.indiedeveloper.org/submit/",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchandloop",
+  "submit_url": "https://launchandloop.com/dashboard/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchbegin",
+  "submit_url": "https://launchbegin.com/projects/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launch-list",
+  "submit_url": "https://www.launch-list.org/submit/product",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchboosts",
+  "submit_url": "https://launchboosts.com/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchbert",
+  "submit_url": "https://launchbert.com/products/create",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchbuck",
+  "submit_url": "https://launchbuck.com/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchbuff",
+  "submit_url": "https://launchbuff.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchit",
+  "submit_url": "https://www.launchit.site/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchnest",
+  "submit_url": "https://launchnest.io/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchleague",
+  "submit_url": "https://launchleague.xyz/submit-product",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchwren",
+  "submit_url": "https://launchwren.com/submit",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchy",
+  "submit_url": "https://launchy.tools/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Launchype",
+  "submit_url": "https://launchype.com/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Leanvibe",
+  "submit_url": "https://leanvibe.io/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Lddir",
+  "submit_url": "https://lddir.com/",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Newtool",
+  "submit_url": "https://newtool.site/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Openmakers",
+  "submit_url": "https://openmakers.io/add-product",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Openupvote",
+  "submit_url": "https://openupvote.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Productarena",
+  "submit_url": "https://productarena.net/",
+  "category": "Launch board",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Proofstories",
+  "submit_url": "https://proofstories.io/",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Publishyoursaas",
+  "submit_url": "https://publishyoursaas.com/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Spotstartups",
+  "submit_url": "https://spotstartups.com/submit.php",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Soproduct",
+  "submit_url": "https://soproduct.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Stackledge",
+  "submit_url": "https://www.stackledge.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Startap.cc",
+  "submit_url": "https://startap.cc/play/project",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Spotlitely",
+  "submit_url": "https://www.spotlitely.com/submit",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Starthub.zip",
+  "submit_url": "https://starthub.zip/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Starterbest",
+  "submit_url": "https://starterbest.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Startup-list",
+  "submit_url": "https://startup-list.org/submit",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Startupranked",
+  "submit_url": "https://startupranked.com/",
+  "category": "Startup directory",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Strictseal",
+  "submit_url": "https://strictseal.com/submit",
+  "category": "General",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Submityourstartup.now",
+  "submit_url": "https://submityourstartup.now/submit",
+  "category": "Reviews",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Supalaun.ch",
+  "submit_url": "https://supalaun.ch/projects/submit",
+  "category": "Launch board",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Tastedir",
+  "submit_url": "https://tastedir.com/submit",
+  "category": "General",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Tools.rodeo",
+  "submit_url": "https://www.tools.rodeo/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Toolverified",
+  "submit_url": "https://www.toolverified.com/submit",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "1payment",
+  "submit_url": "https://1payment.tools/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Agentlocker.ai",
+  "submit_url": "https://agentlocker.ai/agent/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Chatableapps",
+  "submit_url": "https://chatableapps.com/submit",
+  "category": "AI tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "freemium",
+  "popularity": 1
+ },
+ {
+  "name": "Chatdevelopers",
+  "submit_url": "https://chatdevelopers.com/",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Mcpstore",
+  "submit_url": "https://mcpstore.co/submit",
+  "category": "Developer tools",
+  "auth": "google",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Mossai",
+  "submit_url": "https://mossai.org/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Mygemai",
+  "submit_url": "https://mygemai.com/submit",
+  "category": "AI tools",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Pickaitool",
+  "submit_url": "https://pickaitool.com/submit-listing/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Saasbrowser",
+  "submit_url": "https://saasbrowser.com/en/users/sign_up",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "yes",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Startup Listing",
+  "submit_url": "https://startuplist.ing/products/new",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Gopickhost",
+  "submit_url": "https://gopickhost.com/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ },
+ {
+  "name": "Mostpopularaitools",
+  "submit_url": "https://mostpopularaitools.com/",
+  "category": "SaaS catalog",
+  "auth": "account",
+  "captcha": "unknown",
+  "cost": "free",
+  "popularity": 1
+ }
+]
