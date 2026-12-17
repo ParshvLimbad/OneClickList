@@ -2,12 +2,12 @@ import { defineConfig, loadEnv } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
-// Served from https://parshvlimbad.github.io/OneClickList/
+// Served from https://oneclicklist.pages.dev (Cloudflare Pages, static only: no Workers usage).
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '');
   const gsv = env.GOOGLE_SITE_VERIFICATION || '';
   return {
-    base: '/OneClickList/',
+    base: '/',
     plugins: [react(), tailwindcss(), {
       name: 'site-verification',
       // Set GOOGLE_SITE_VERIFICATION (repo variable in Actions, or .env locally) to add the Search Console tag.

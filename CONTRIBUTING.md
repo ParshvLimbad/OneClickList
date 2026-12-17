@@ -48,7 +48,7 @@ npm install
 npm run dev
 ```
 
-Its stats and directory names are generated from `server/directories.seed.json` on every build. Pushing changes to `main` deploys it through `.github/workflows/pages.yml`.
+Its stats and directory names are generated from `server/directories.seed.json` on every build. It is hosted on Cloudflare Pages (static only), which rebuilds it from `main` on every push: root directory `site`, build command `npm run build`, output `dist`.
 
 ## Testing changes safely
 

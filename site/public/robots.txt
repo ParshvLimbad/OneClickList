@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://parshvlimbad.github.io/OneClickList/sitemap.xml
+Sitemap: https://oneclicklist.pages.dev/sitemap.xml
